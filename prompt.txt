@@ -1,0 +1,10 @@
+Build one make.fun entry for Your Game Character's One-Line Yelp Review of You.
+Write one line, at most 199 characters, in English.
+The line is a Yelp-style review by a video game character rating its player.
+Carry star-rating energy and name one concrete player habit.
+Make the character's voice distinct, specific, witty, and land the joke.
+Generate candidates with TokenRouter, add own lines, blind-judge them fresh.
+Build only from the winning line; do not read previous entries' code.
+Program writes the line to /output/entry.txt and prints it.
+GitHub-backed entry: public repo with About, badges, and bounty link.
+Stop before submitting; the monitor submits.
